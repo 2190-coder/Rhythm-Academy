@@ -202,6 +202,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 /* Gold accents on navy sections */
 .results .eyebrow,.contact .eyebrow,.way.dark .tag,.res b sup,.c-details span{color:var(--gold)}
 
+/* Student quotes on the navy band */
+.results .t-grid{grid-template-columns:repeat(2,1fr)}
+.results .t{background:transparent;border-color:rgba(255,255,255,.14)}
+.results .t p{color:#E3E8F0}
+.results .t .who{color:#fff}
+.results .t .who small{color:#97A3BA}
+@media (max-width:960px){.results .t-grid{grid-template-columns:1fr}}
+
 /* Floating WhatsApp button */
 .wa-float{position:fixed;right:22px;bottom:22px;width:54px;height:54px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.18);z-index:60;transition:.25s}
 .wa-float:hover{transform:translateY(-3px)}
@@ -247,7 +255,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <a href="#subjects">Subjects</a>
       <a href="#learn">Classes</a>
       <a href="#parents">Parents</a>
-      <a href="#results">Results</a>
+      <a href="#results">Students</a>
       <a href="#videos">Lectures</a>
       <a href="#" data-wa="demo" class="btn btn-solid">Free Demo Class</a>
     </nav>
@@ -270,7 +278,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <p class="cta-note">No fees, no commitment. <span class="hi">डेमो क्लास बिल्कुल निःशुल्क है।</span></p>
     </div>
     <div class="reveal">
-      <div class="portrait"></div>
+      <div class="portrait"><img src="photo.jpg" alt="Sarika Jain, founder of Rhythm Commerce Academy" style="object-position:50% 12%"></div>
       <div class="portrait-cap"><span>Sarika Jain</span><span>Founder &amp; Educator</span></div>
     </div>
   </div>
@@ -370,32 +378,19 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   </div>
 </section>
 
-<!-- ================= RESULTS ================= -->
-<!-- PLACEHOLDER RESULTS: replace with real toppers before going live -->
+<!-- ================= STUDENTS (testimonials) ================= -->
+<!-- DRAFT QUOTES: show each student their line and get an OK, or use their own words -->
 <section class="results" id="results">
   <div class="wrap">
     <div class="reveal">
-      <span class="eyebrow">Results</span>
-      <h2>Our students, in their own numbers.</h2>
-      <p class="lead">Many students score above 90, and some score a perfect 100 in their subjects. A few recent results:</p>
+      <span class="eyebrow">Students</span>
+      <h2>What our students say.</h2>
     </div>
-    <div class="res-grid reveal">
-      <div class="res"><b>98<sup>%</sup></b><div class="who">Rhythm</div><div class="what">Class 12 · CBSE</div></div>
-      <div class="res"><b>90<sup>%</sup></b><div class="who">Reva</div><div class="what">Class 12 · MP Board</div></div>
-      <div class="res"><b>82<sup>%</sup></b><div class="who">Kunj</div><div class="what">Class 12 · CBSE</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= TESTIMONIALS ================= -->
-<!-- PLACEHOLDER QUOTES: replace with real student/parent words before going live -->
-<section id="testimonials">
-  <div class="wrap">
-    <div class="reveal"><span class="eyebrow">Testimonials</span><h2>What students say.</h2></div>
     <div class="t-grid">
-      <div class="t reveal"><div class="q">“</div><p>Accounts used to scare me. Ma'am explained every entry until it made sense, and I went into the board exam confident.</p><div class="who">Rhythm<small>Class 12, CBSE</small></div></div>
-      <div class="t reveal"><div class="q">“</div><p>The revision videos before the exams were exactly what I needed. Clear, to the point and focused on what really comes in the paper.</p><div class="who">Reva<small>Class 12, MP Board</small></div></div>
-      <div class="t reveal"><div class="q">“</div><p>She is patient and always ready to clear a doubt. Economics finally became a scoring subject for me.</p><div class="who">Kunj<small>Class 12, CBSE</small></div></div>
+      <div class="t reveal"><div class="q">“</div><p>Accounts used to scare me. Ma'am explained every entry until it made sense, and I walked into my board exam feeling confident.</p><div class="who">Rhythm<small>Class 12, CBSE</small></div></div>
+      <div class="t reveal"><div class="q">“</div><p>Her revision sessions before the boards were exactly what I needed. Clear, to the point, and focused on what actually comes in the paper.</p><div class="who">Bhuvnesh<small>Class 12, MP Board</small></div></div>
+      <div class="t reveal"><div class="q">“</div><p>Economics finally clicked for me. She never minds explaining a doubt twice, and diagrams are so much easier now.</p><div class="who">Aniket<small>Class 11, CBSE</small></div></div>
+      <div class="t reveal"><div class="q">“</div><p>Business Studies answers used to feel endless. Ma'am taught me to write them the way examiners want, and my marks showed it.</p><div class="who">Takshi<small>Class 12, CBSE</small></div></div>
     </div>
   </div>
 </section>
@@ -474,7 +469,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
              Example for +91 98765 43210 -> "919876543210"
    =================================================== */
 const SITE = {
-  whatsapp: "+919826951859",
+  whatsapp: "919826951859",
   email:    "rhythmacademy@gmail.com",
   waText:   "Hello, I'd like to know about the commerce batches at Rhythm Commerce Academy.",
   demoText: "Hello, I'd like to book a free demo class. Student's class and board: "
